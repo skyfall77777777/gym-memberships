@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | IronPulse Fitness</title>
+<meta name="description" content="Home | IronPulse Fitness: gym memberships, classes, personal training and free trial booking.">
+<meta property="og:title" content="Home | IronPulse Fitness">
+<meta name="theme-color" content="#08080a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M12 4h8l-8 24H4z M22 4h6l-8 24h-6z' fill='%23e5242a'/%3E%3C/svg%3E">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body data-page="index">
+<main id="content">
+<div class="hero">
+  <div class="hero-scene" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="hero-ghost" aria-hidden="true">NO<br>LIMITS</div>
+  <div class="hero-art" id="heroArt" aria-hidden="true">
+    <svg viewBox="0 0 600 600">
+      <defs><linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a4d55"/><stop offset=".5" stop-color="#15161a"/><stop offset="1" stop-color="#050506"/></linearGradient></defs>
+      <circle cx="300" cy="300" r="230" fill="url(#steel)" stroke="#e5242a" stroke-width="3"/>
+      <circle cx="300" cy="300" r="185" fill="none" stroke="#000" stroke-width="22"/>
+      <circle cx="300" cy="300" r="120" fill="none" stroke="#3a3d44" stroke-width="3"/>
+      <circle cx="300" cy="300" r="48" fill="#08080a" stroke="#8b8e96" stroke-width="12"/>
+      <text x="300" y="212" fill="#b9bcc4" font-family="Anton,Impact,sans-serif" font-size="44" text-anchor="middle" letter-spacing="8">IRONPULSE</text>
+      <text x="300" y="418" fill="#e5242a" font-family="Anton,Impact,sans-serif" font-size="56" text-anchor="middle">20 KG</text>
+    </svg>
+  </div>
+  <div class="container-fluid hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Your training starts here</p>
+      <h1>Train hard<span>Own it</span></h1>
+      <p class="hero-tags">Focused training<br>Honest coaching<br>Steady progress</p>
+      <div class="d-flex flex-wrap align-items-center gap-4"><a class="btn btn-accent btn-lg" href="trial.html">Book a free trial</a><a class="round-cta m-0" href="services.html"><b aria-hidden="true">→</b> Explore programs</a></div>
+      <div class="stats"><div><strong>8</strong>Programs</div><div><strong>5</strong>Coaches</div><div><strong>6</strong>Days of classes</div></div>
+    </div>
+    <div class="hero-side">
+      <a href="plans.html"><em aria-hidden="true">🏋️</em><span>Personal<br><b>Training</b></span><i aria-hidden="true">→</i></a>
+      <a href="about.html"><em aria-hidden="true">🏢</em><span>Our gym<br><b>Facilities</b></span><i aria-hidden="true">→</i></a>
+      <a href="register.html"><em aria-hidden="true">★</em><span>Start today<br><b>Join Now</b></span><i aria-hidden="true">→</i></a>
+    </div>
+  </div>
+</div>
+<section class=""><div class="container"><div class="row align-items-center g-4"><div class="col-lg-6"><h2>Welcome to IronPulse</h2><p>We are a neighbourhood gym built around good coaching. Train on your own, join a group class, or work one to one with a trainer.</p><a href="about.html" class="btn btn-outline-light">About us</a></div><div class="col-lg-6" id="intro"></div></div></div></section><section class="soft"><div class="container"><h2 class="mb-4">Featured services</h2><div class="row g-3"><div class="col-md-6 col-lg-3"><div class="card card-hover h-100"><div class="card-body"><h3 class="h5">Weight training</h3><p class="mb-0">Free weights, racks and machines.</p></div></div></div><div class="col-md-6 col-lg-3"><div class="card card-hover h-100"><div class="card-body"><h3 class="h5">Yoga</h3><p class="mb-0">Mobility, breathing and balance.</p></div></div></div><div class="col-md-6 col-lg-3"><div class="card card-hover h-100"><div class="card-body"><h3 class="h5">CrossFit</h3><p class="mb-0">High-intensity functional sessions.</p></div></div></div><div class="col-md-6 col-lg-3"><div class="card card-hover h-100"><div class="card-body"><h3 class="h5">Weight loss</h3><p class="mb-0">Training and food guidance together.</p></div></div></div></div><a class="btn btn-outline-light mt-4" href="services.html">All services</a></div></section><section class=""><div class="container"><h2 class="mb-4">Membership highlights</h2><div class="row g-3" id="highlights"></div></div></section><section class="soft"><div class="container"><h2 class="mb-4">What members say</h2><div id="reviews" class="carousel slide " data-bs-ride="carousel"></div></div></section>
+<section><div class="container"><div class="row gy-5 gx-4"><div class="col-lg-5"><h2>BMI calculator</h2><p>A rough screening number for adults. It does not account for muscle mass and is not a diagnosis.</p><form id="bmi" class="row g-2" novalidate><div class="col-6"><label class="form-label" for="cm">Height (cm)</label><input class="form-control" id="cm" type="number" min="100" max="250" required></div><div class="col-6"><label class="form-label" for="kg">Weight (kg)</label><input class="form-control" id="kg" type="number" min="30" max="300" required></div><div class="col-12"><button class="btn btn-accent">Calculate</button></div></form><p class="mt-3 fs-5" id="bmiOut" role="status"></p></div><div class="col-lg-7"><h2>Common questions</h2><div class="accordion" id="faq"><div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q0">Do I need gym experience?</button></h3><div id="q0" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">No. A coach can walk you through the basics on your first visit.</div></div></div><div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q1">What should I bring?</button></h3><div id="q1" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Training shoes, comfortable clothes, a towel and a water bottle.</div></div></div><div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">Can I try before joining?</button></h3><div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Yes. Request a free trial and we will confirm a time.</div></div></div><div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">How do I renew?</button></h3><div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Log in to the member portal and choose a plan under Pay or renew.</div></div></div><div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4">I have a medical condition. Can I train?</button></h3><div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Ask your doctor first, then tell your coach before you start.</div></div></div></div></div></div></div></section>
+<section class="trial-band"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-3"><div><h2 class="mb-1">Try us before you join</h2><p class="mb-0">Meet a coach and see the floor.</p></div><a class="btn btn-light btn-lg" href="trial.html">Book a free trial</a></div></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/common.js"></script>
+<script src="js/public.js"></script>
+<script src="js/extras.js"></script>
+</body>
+</html>

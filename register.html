@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join Now | IronPulse Fitness</title>
+<meta name="description" content="Join Now | IronPulse Fitness: gym memberships, classes, personal training and free trial booking.">
+<meta property="og:title" content="Join Now | IronPulse Fitness">
+<meta name="theme-color" content="#08080a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M12 4h8l-8 24H4z M22 4h6l-8 24h-6z' fill='%23e5242a'/%3E%3C/svg%3E">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body data-page="register">
+<main id="content">
+<div class="page-head"><div class="container"><h1>Online registration</h1><p class="mb-0">Create your account, then pay from your member portal</p></div></div><section class=""><div class="container"><div class="row justify-content-center"><div class="col-lg-9"><div id="msg"></div><form id="reg" class="row g-3" novalidate><div class="col-md-6"><label class="form-label" for="name">Full name</label><input class="form-control" id="name" name="name" type="text" required minlength="2" maxlength="60" autocomplete="name"></div><div class="col-md-6"><label class="form-label" for="dob">Date of birth</label><input class="form-control" id="dob" name="dob" type="date" required></div><div class="col-md-6"><label class="form-label" for="gender">Gender</label><select class="form-select" id="gender" name="gender" required><option value="">Choose…</option><option>Female</option><option>Male</option><option>Other</option><option>Prefer not to say</option></select></div><div class="col-md-6"><label class="form-label" for="phone">Phone number</label><input class="form-control" id="phone" name="phone" type="tel" required pattern="[0-9]{10}" title="10 digits" autocomplete="tel"></div><div class="col-md-6"><label class="form-label" for="email">Email address</label><input class="form-control" id="email" name="email" type="email" required autocomplete="email"></div><div class="col-md-6"><label class="form-label" for="planId">Membership plan</label><select class="form-select" id="planId" name="planId" required></select></div><div class="col-12"><label class="form-label" for="address">Address</label><textarea class="form-control" id="address" name="address" required maxlength="250"></textarea></div><div class="col-md-6"><label class="form-label" for="registered">Registration date</label><input class="form-control" id="registered" name="registered" type="date" required readonly></div><div class="col-md-6"><label class="form-label" for="username">Username</label><input class="form-control" id="username" name="username" type="text" required pattern="[A-Za-z0-9_]{3,20}" title="3-20 letters, numbers or _" autocomplete="username"></div><div class="col-md-6"><label class="form-label" for="password">Password (8+ characters)</label><input class="form-control" id="password" name="password" type="password" required minlength="8" autocomplete="new-password"></div><div class="col-md-6"><label class="form-label" for="confirm">Confirm password</label><input class="form-control" id="confirm" name="confirm" type="password" required autocomplete="new-password"></div><div class="col-12"><button class="btn btn-accent btn-lg">Submit registration</button></div></form></div></div></div></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/common.js"></script>
+<script src="js/public.js"></script>
+</body>
+</html>
